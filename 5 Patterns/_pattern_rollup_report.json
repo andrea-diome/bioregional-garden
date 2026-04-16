@@ -1,0 +1,40 @@
+{
+  "pattern_groups": [
+    "Ecosystem Regeneration",
+    "Agro-Bioeconomy",
+    "Services & Infrastructure",
+    "Ways of Knowing",
+    "Hubs & Centers",
+    "Mapping & Indicators",
+    "Community Governance",
+    "Legal Stewardship",
+    "Systemic Finance",
+    "Alternative Finance"
+  ],
+  "output_files": [
+    "Bioregional Observatory/5 Patterns/1 Ecosystem Regeneration.md",
+    "Bioregional Observatory/5 Patterns/2 Agro-Bioeconomy.md",
+    "Bioregional Observatory/5 Patterns/3 Services & Infrastructure.md",
+    "Bioregional Observatory/5 Patterns/5 Ways of Knowing.md",
+    "Bioregional Observatory/5 Patterns/4 Hubs & Centers.md",
+    "Bioregional Observatory/5 Patterns/6 Mapping & Indicators.md",
+    "Bioregional Observatory/5 Patterns/7 Community Governance.md",
+    "Bioregional Observatory/5 Patterns/8 Legal Stewardship.md",
+    "Bioregional Observatory/5 Patterns/9 Systemic Finance.md",
+    "Bioregional Observatory/5 Patterns/10 Alternative Finance.md"
+  ],
+  "orgs_total_with_case_studies": 50,
+  "orgs_found_files": 50,
+  "orgs_missing_files": [],
+  "orgs_with_no_activities_section": [],
+  "activity_blocks_total": 226,
+  "activity_blocks_routed_at_least_once": 226,
+  "activity_blocks_unrouted_total": 0,
+  "unmapped_activities_doc": "Bioregional Observatory/5 Patterns/Unmapped Activities.md",
+  "activity_blocks_with_no_tags": [],
+  "tags_not_in_any_group": {},
+  "notes": {
+    "routing_rule": "An activity block is routed to every pattern-group doc whose tag-table contains at least one of the block's hashtag tokens.",
+    "tag_detection": "Uses hashtag tokens found on consecutive lines immediately after each '### <Activity>' heading inside '## Activities'."
+  }
+}

@@ -1,0 +1,35 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.folder == "Bioregional Observatory/4 Bioregional Organizations"
+    order:
+      - file.name
+      - category
+      - website
+      - description
+      - location
+      - bioregional_context
+      - patterns
+      - links
+      - place
+      - id
+      - network-affiliation
+      - status
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: Category
+        direction: ASC
+    columnSize:
+      file.name: 259
+      note.category: 158
+      note.bioregional_context: 366
+      note.patterns: 265
+  - type: map
+    name: Map
+    order:
+      - file.name
+      - Description
+    coordinates: note.location

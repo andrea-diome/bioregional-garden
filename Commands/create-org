@@ -1,0 +1,19 @@
+#!/bin/bash
+# Custom command to create organization notes from source files
+# Usage: create-org "6 🍂 Compost/Bioregional Sources/Source File.md"
+#        create-org Source\ File.md  (if already in the Bioregional Sources folder)
+
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+NODE_SCRIPT="$SCRIPT_DIR/create-org-note.js"
+
+# If argument starts with a slash, assume full path
+if [[ "$1" == /* ]]; then
+    node "$NODE_SCRIPT" "$1"
+# If argument contains "Bioregional Sources" or "Compost", assume full path
+elif [[ "$1" == *"Bioregional Sources"* ]] || [[ "$1" == *"Compost"* ]]; then
+    node "$NODE_SCRIPT" "$1"
+else
+    # Otherwise, assume it's relative to Bioregional Sources folder
+    node "$NODE_SCRIPT" "6 🍂 Compost/Bioregional Sources/$1"
+fi
+

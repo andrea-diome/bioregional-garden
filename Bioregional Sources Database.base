@@ -1,0 +1,19 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.folder == "Bioregional Observatory/2 Bioregional Sources"
+    order:
+      - file.name
+      - description
+      - author
+      - related_organizations
+      - link
+      - published_date
+      - source_title
+      - tags
+    columnSize:
+      file.name: 273
+      note.description: 298
+      note.author: 177
