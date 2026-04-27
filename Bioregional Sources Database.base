@@ -3,7 +3,7 @@ views:
     name: Table
     filters:
       and:
-        - file.folder == "Bioregional Observatory/2 Bioregional Sources"
+        - file.folder == "Bioregional Garden/2 Bioregional Sources"
     order:
       - file.name
       - description
@@ -13,6 +13,9 @@ views:
       - published_date
       - source_title
       - tags
+    sort:
+      - property: Author
+        direction: ASC
     columnSize:
       file.name: 273
       note.description: 298

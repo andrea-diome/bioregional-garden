@@ -1,6 +1,6 @@
 ## Now
 ### Contextual
- - [ ] create [[00 index]] with explanation
+ - [ ] create [[260417 About]] with explanation
 ### Bioregional Organizations
 - [x] automated edit
 	- [x] Add item to frontmatter: detailed case study or not 
