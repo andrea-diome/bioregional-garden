@@ -29,7 +29,7 @@ network-affiliation:
 links:
   - https://www.youtube.com/watch?v=EcpcXG1iGr0&t=7s&ab_channel=ComunidadIndigenaJos%C3%A9LuisCaniulef
   - https://youtu.be/R0G68ROe3U8
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Comunidad Indígena José Luis Caniulef descends from people who moved inland from Lican Ray on Lake Calafquén centuries ago. The name Caniulef—“fast vultures,” perhaps from spring flocks—stuck to this river-crossed forest. The place is Afunalhue: in Mapudungún, *afu* is what has ended or rotted and *alhue* is soul—a name for souls that once were here and no longer are, echoing traces of earlier inhabitants when the family arrived.
@@ -82,7 +82,7 @@ The horizon is still clear: work across scales, follow water to the sea, and hol
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

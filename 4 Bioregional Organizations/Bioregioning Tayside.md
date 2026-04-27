@@ -32,7 +32,7 @@ network-affiliation:
 links:
   - https://storymaps.arcgis.com/collections/c12190aeb01b47679345aa4c1d45a2e0
   - https://erichtcatchment.scot/wp-content/uploads/2025/03/Stocktake-and-Gap-Analysis_summary-compressed.pdf
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -85,7 +85,7 @@ Priorities on the horizon include deeper mapping (including carbon sequestration
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

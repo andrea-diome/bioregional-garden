@@ -27,7 +27,7 @@ patterns:
   - Construction_and_Infrastructure
 links:
   - https://youtu.be/i6QhjPB8des
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 
 ## Background
@@ -68,7 +68,7 @@ The collective still bets on living culture over museification—heritage as pra
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

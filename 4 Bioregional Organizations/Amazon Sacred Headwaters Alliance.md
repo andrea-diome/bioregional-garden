@@ -37,7 +37,7 @@ links:
   - https://cuencasagradas.org/wp-content/uploads/2021/10/ENG_PLAN-BIOREGIONAL_10_2021.pdf
   - https://medium.com/regen-network/indigenous-led-group-launches-cutting-edge-biocultural-jaguar-credits-ac981c74c37a
   - https://app.regen.network/project/sharamentsa-pilot
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Where the Andes' glacial peaks descend to meet the Amazon basin, an experiment in intercultural governance is taking shape across [35 million hectares](https://cuencasagradas.org/wp-content/uploads/2021/10/ENG_PLAN-BIOREGIONAL_10_2021.pdf) of one of Earth's most biodiverse regions. The bioregion encompasses more than [50 distinct ecosystems](https://youtu.be/4VG88nc2s6E), fed by rich hydrology flowing from Andean glaciers into the Amazon. The region plays a crucial role in carbon absorption, with 60% of the bioregion composed of [protected areas and Indigenous territories](https://youtu.be/4VG88nc2s6E), creating a unique governance landscape where conservation and indigenous sovereignty intersect.
@@ -82,7 +82,7 @@ The comprehensive approach to ecosocial transition represents a significant effo
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

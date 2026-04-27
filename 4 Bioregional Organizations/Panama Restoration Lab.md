@@ -26,7 +26,7 @@ patterns:
   - Venture_Cultivation
 links:
   - https://www.youtube.com/watch?v=nowoYmBRijw
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -71,7 +71,7 @@ The ambition parallels Panama’s historic canal role: once a chokepoint for tra
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

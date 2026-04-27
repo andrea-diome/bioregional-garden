@@ -26,7 +26,7 @@ patterns:
 network-affiliation: []
 links:
   - https://youtu.be/VEORXmWyKkE
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Located in Northern Catalonia, La Garrotxa encompasses [21 municipalities with approximately 60,000 residents](https://youtu.be/VEORXmWyKkE). It's a mountainous comarca (county) best known for its dramatic volcanic landscape. The region features over 40 dormant volcanic cones, lush forests, and fertile valleys shaped by ancient lava flows. La Garrotxa has a strong tradition of environmental stewardship, sustainable tourism, and local food systems.
@@ -77,7 +77,7 @@ Their experience suggests bioregional governance can change how people relate to
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

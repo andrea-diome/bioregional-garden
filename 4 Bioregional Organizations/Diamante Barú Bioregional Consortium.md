@@ -33,7 +33,7 @@ network-affiliation:
 links:
   - https://youtu.be/YPJ2Thbgbdc
   - https://youtu.be/teEfB0Q-xpE
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -90,7 +90,7 @@ The bet is direct: capital can reach grassroots action; governance can follow In
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

@@ -23,7 +23,7 @@ patterns:
   - Habitat_Connectivity
 links:
   - https://youtu.be/RhXCT1toHIs
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -63,7 +63,7 @@ MIKIA’s programme mix—centres, maps, and intergenerational curricula—treat
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

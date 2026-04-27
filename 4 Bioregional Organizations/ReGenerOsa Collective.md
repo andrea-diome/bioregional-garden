@@ -34,7 +34,7 @@ network-affiliation:
 links:
   - https://youtu.be/Ip_SmDZgC2o
   - https://youtu.be/nowoYmBRijw
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Osa Peninsula in southern Costa Rica sits where Pacific coastline meets tropical rainforest. It is often called the [most biologically intense place on Earth](https://youtu.be/nowoYmBRijw). Less than one-thousandth of the planet’s land mass holds [about 2.5% of global biodiversity](https://youtu.be/Ip_SmDZgC2o)—rainforest, mangroves, and wildlife at a scale that draws worldwide attention.
@@ -82,7 +82,7 @@ The long-term aim is to co-create a municipal strategy for a fully regenerative 
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

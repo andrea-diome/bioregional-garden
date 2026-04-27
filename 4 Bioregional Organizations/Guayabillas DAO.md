@@ -29,7 +29,7 @@ patterns:
   - Knowledge_Artefacts
 network-affiliation: []
 links: []
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Guayabillas de Pacto sits in the Chocó-Andean Biodiversity Region, a globally important biodiversity hotspot facing deforestation, degradation from unsustainable agriculture, and limited governance capacity at local levels. 
@@ -74,7 +74,7 @@ The pilot is meant to scale across neighbouring communities and parishes—neste
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

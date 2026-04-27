@@ -1,4 +1,5 @@
 ---
+id: bioregional-weaving-alliance-ireland
 type: organization
 category: Bioregional Organizer
 website: https://bioregion.ie/
@@ -38,7 +39,7 @@ links:
   - https://bioregion.ie/
   - https://www.youtube.com/watch?v=i5GEa804rO0
   - https://bioregion.ie/bioregional-finance/
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 
 ## Background
@@ -97,7 +98,7 @@ Through their deep demonstration partnership with the Irish government and their
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

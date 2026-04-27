@@ -30,7 +30,7 @@ patterns:
 network-affiliation: []
 links:
   - https://www.biofi.earth/biofi-book
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Southeast Alaska is a coastal and island-rich region spanning over [500 miles from Yakutat in the north to Hydaburg in the south](https://www.biofi.earth/biofi-book). This bioculturally significant area is the ancestral and present-day homeland of the Tlingit, Haida, and Tsimshian peoples, whose governance, economies, and lifeways are deeply tied to the region's forests, salmon streams, and marine ecosystems—relationships forged over thousands of years.
@@ -107,7 +107,7 @@ They're showing that economic development doesn't have to mean choosing between 
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

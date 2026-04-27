@@ -26,7 +26,7 @@ network-affiliation:
   - "[[r3-0]]"
 links:
   - https://youtu.be/ntsUgQDkts0
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Regen Sydney works in the Sydney Basin Bioregion on the lands of the Gadigal people. Like many wealthy cities, Sydney overshoots ecological limits while still falling short on social foundations—the “doughnut” gap between planetary boundaries and fair social outcomes.
@@ -70,7 +70,7 @@ The through-line remains: transition toward a life-affirming economy, linking pe
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

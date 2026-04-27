@@ -32,7 +32,7 @@ network-affiliation: []
 links:
   - https://www.canva.com/design/DAGZcco_p_s/SGmpZwnbMJKz-03C8c8GgQ/edit
   - https://www.ceew.in/sustainable-agriculture-initiatives/tarun-bharat-sangh-johad-water-conservation-harvesting-and-revitalisation
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Rajasthan is India's largest state by area and one of its most water-scarce regions: arid and semi-arid country with typically [200–400mm of rain per year](https://www.canva.com/design/DAGZcco_p_s/SGmpZwnbMJKz-03C8c8GgQ/edit). Falling groundwater, desertification, and a more erratic monsoon deepen the crisis. Harvesting traditions that had sustained communities for generations were neglected in recent decades, contributing to farm decline and outmigration.
@@ -97,7 +97,7 @@ As Rajendra Singh and Indira Khurana write in “Rejuvenation of Rivers”: “C
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

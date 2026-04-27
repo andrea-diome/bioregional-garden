@@ -32,7 +32,7 @@ network-affiliation:
   - "[[BioFi Project]]"
 links:
   - https://youtu.be/nowoYmBRijw
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Green Valley watershed is a compact [40-square-mile bioregion](https://youtu.be/nowoYmBRijw) in western Sonoma County, California, centered on Graton ([about 1,800 residents](https://youtu.be/nowoYmBRijw)). Rolling hills, vineyards, farmland, and forests define the area, with the watershed itself as a natural frame. Over the past century the local economy moved from apples toward wine; the community is now writing another chapter.
@@ -95,7 +95,7 @@ In the Green Valley watershed—hills, vineyards, farmland, forest—people are 
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

@@ -37,7 +37,7 @@ patterns:
 network-affiliation: []
 links:
   - https://www.canva.com/design/DAGZcco_p_s/SGmpZwnbMJKz-03C8c8GgQ/edit
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -105,7 +105,7 @@ The 25-year programme still aims at a diversified, equitable circular Sabah. Cli
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

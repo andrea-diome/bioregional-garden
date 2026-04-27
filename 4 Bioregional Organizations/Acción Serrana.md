@@ -32,7 +32,7 @@ network-affiliation:
 links:
   - https://youtu.be/zS367PdPNqw
   - https://youtu.be/YPJ2Thbgbdc
-status: ✅ Human Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 In the heart of Argentina, the Sierras Grandes of Córdoba represent the southernmost extension of the Andean mountain system. This high-altitude landscape shelters the [Polylepis australis](https://youtu.be/zS367PdPNqw) forest—known locally as "tabaquillo"—the highest-growing native trees in the region, forming the highest forest on Earth. These forests are critically important: they protect watershed headwaters, improve soil quality through fallen leaves and root systems, retain soil against erosion, and provide habitat for many endemic species adapted to the harsh mountain environment.
@@ -83,7 +83,7 @@ By 2025, the organization expects to reach the milestone of [1 million trees pla
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

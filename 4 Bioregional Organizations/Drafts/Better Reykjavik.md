@@ -80,7 +80,7 @@ The region continues to strive to further evolve their democratic culture, build
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"4 🍎 Fruits/Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

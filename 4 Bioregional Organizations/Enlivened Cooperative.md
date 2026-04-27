@@ -25,7 +25,7 @@ patterns:
 network-affiliation:
 links:
   - https://youtu.be/4VG88nc2s6E
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -68,7 +68,7 @@ This work exemplifies the Enlivened Cooperative's mission of combining knowledge
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

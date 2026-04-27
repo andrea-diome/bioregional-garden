@@ -33,7 +33,7 @@ network-affiliation: []
 links:
   - https://legacyproject.org/7gen/bioregionallearning.html
   - https://legacyproject.org/7gen/bioregionalfunding.html
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Greater Toronto Area (GTA) is Canada's most populous urban region, encompassing the city of Toronto and surrounding municipalities across the Golden Horseshoe. Situated along the northwestern shore of Lake Ontario, the GTA includes a mix of dense urban centers, suburban sprawl, agricultural lands, and remnants of the Carolinian forest zone—one of the most biodiverse ecosystems in the country.
@@ -74,7 +74,7 @@ Sectors that could channel impact toward ecological renewal and community well-b
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

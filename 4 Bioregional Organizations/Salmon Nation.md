@@ -37,7 +37,7 @@ links:
   - https://www.salmonnation.net/
   - https://www.youtube.com/watch?v=nowoYmBRijw
   - https://www.salmonreturns.com/
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 For thousands of years, the salmon's annual return defined the rhythm of life for the Indigenous peoples of North America, who developed rich cultural traditions around this natural abundance. This place—where salmon and human communities have been intertwined for millennia—represents a unique bioregion now known as Salmon Nation. Today, [30 million people live within the historical range of wild Pacific salmon](https://www.youtube.com/watch?v=irroTN2FSFk), citizens of this nation whether they realize it or not. They inherit the benefits of an ecosystem that, when healthy, sustains not just salmon but entire watersheds and the communities that depend on them.
@@ -92,7 +92,7 @@ Salmon Nation is a movement built on the recognition that when salmon flourish, 
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

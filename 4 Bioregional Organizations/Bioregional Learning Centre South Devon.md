@@ -31,7 +31,7 @@ patterns:
 links:
   - https://youtu.be/m47HX3U2Auo
   - https://devondoughnut.org/
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Bioregional Learning Centre (BLC) in South Devon operates in a region defined by five rivers flowing from Dartmoor in the north to the English Channel in the south. The River Tamar in the west has served as the historic boundary between Cornwall and Devon since the 7th century, while the River Teign marks the eastern boundary. 
@@ -79,7 +79,7 @@ The BLC has been doing extensive projects, particularly on rivers, engaging loca
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

@@ -23,7 +23,7 @@ patterns:
 links:
   - https://www.youtube.com/watch?v=YPJ2Thbgbdc&ab_channel=TheBioFiProject
   - https://docs.google.com/presentation/d/1VXzDAQLXPgoaNgo0Nzb0RlUfpjPUWOql69qagKkHKF0/edit?usp=sharing
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 "I belong to this place called Igyagig in Yupik, which means 'where Lake Iliamna is swallowed by the Queijek river,' which then flows into Bristol Bay, Alaska."
@@ -64,7 +64,7 @@ The theory of change is familiar governance plus strategic acquisitions and ease
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

@@ -26,7 +26,7 @@ patterns:
 network-affiliation:
 links:
   - https://www.luma.org/en/arles/atelierluma.html
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Camargue region of southern France stretches between the Mediterranean Sea and Camargue National Park, a landscape shaped by both natural processes and industrial heritage. Atelier LUMA operates from a converted railway station in Arles, part of the Luma Arles cultural institute.
@@ -51,7 +51,7 @@ All this methodology is written down in their book, *Atelier Luma: Bioregional D
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

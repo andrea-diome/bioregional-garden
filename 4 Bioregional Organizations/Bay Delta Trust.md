@@ -24,7 +24,7 @@ patterns:
 links:
   - https://www.notion.so/c59dc12d6ce14f858e6bfdfbe4fb7d54?pvs=21
   - https://www.youtube.com/watch?v=Vgt9g24gi7Q&t=1s&ab_channel=BioregionalTV
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 In the San Francisco Bay–Sacramento–San Joaquin River Delta bioregion, Coast Miwok and Ohlone peoples and their ancestors sustained relations with the land and water over countless generations—interwoven, like coast redwoods that support one another though their roots are shallow, so the grove stands.
@@ -51,7 +51,7 @@ The Trust describes itself as still in a discovery phase: listening, interviewin
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {
