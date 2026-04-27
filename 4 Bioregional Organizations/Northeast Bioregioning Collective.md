@@ -30,7 +30,7 @@ links:
   - https://www.youtube.com/watch?v=YPJ2Thbgbdc&ab_channel=TheBioFiProject
   - https://www.wellspringcommons.org/bioregioningcollective
   - https://biobasedcollective.org/
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -73,7 +73,7 @@ Ingredients are present—systems maps, finance prototypes, land work, learning 
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

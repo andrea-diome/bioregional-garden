@@ -24,7 +24,7 @@ patterns:
   - Learning_Programs
 links:
   - https://youtu.be/R0G68ROe3U8
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Bajo Sinú lies in Colombia’s Caribbean interior (Córdoba), where the Sinú River and its wetlands structure both ecology and livelihoods. Wetlands, floodplains, and traditional farming and fishing economies have faced mounting pressure from industrial agriculture, overfishing, and extractive models—eroding incomes, fraying social fabric, and weakening people’s everyday connection to the territory they depend on.
@@ -65,7 +65,7 @@ The organization engages with institutions and governments to advocate for narra
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

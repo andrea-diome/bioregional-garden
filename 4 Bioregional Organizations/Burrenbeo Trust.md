@@ -31,7 +31,7 @@ patterns:
   - Congressing_and_Events
 network-affiliation:
 links:
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Burren is a bare karstified limestone landscape in the west of Ireland, on the Atlantic coast—a rare and unique place that [contains about 70% of Ireland's native flora](https://youtu.be/k8Jevs4ZcE4). The region is remarkable for its mix of Arctic, Alpine, and Mediterranean plants growing together on these grasslands. In a country facing a declared biodiversity crisis and climate crisis, the Burren represents one of the last great landscapes that is relatively intact and highly biodiverse.
@@ -77,7 +77,7 @@ Fifteen years of field monitoring under the results-based model show **year-on-y
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

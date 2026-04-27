@@ -30,7 +30,7 @@ network-affiliation:
 links:
   - https://youtu.be/VEORXmWyKkE
   - https://commonland.com/landscapes/restoring-land-and-seascapes-in-a-tourist-hotspot/
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Mallorca's ecological balance and social cohesion are severely threatened by over-tourism and climate change. Climate change happens at a rate [20% higher in the Mediterranean](https://commonland.com/landscapes/restoring-land-and-seascapes-in-a-tourist-hotspot/) than elsewhere in the world. Many of Mallorca's native species are facing existential challenges from ecological changes, such as warming seas. The boom in land speculation from tourism has also caused a rapid increase in land and housing prices, negatively affecting local communities. There is growing recognition of the need to regenerate the island's land- and seascapes and tackle negative socio-economic trends resulting from human activities.
@@ -63,7 +63,7 @@ Opportunities ahead include: restoring land and seascapes holistically as interc
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

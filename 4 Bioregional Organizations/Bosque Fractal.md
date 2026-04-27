@@ -33,7 +33,7 @@ network-affiliation:
 links:
   - https://www.youtube.com/watch?v=nowoYmBRijw
   - https://docs.google.com/presentation/d/1Ow3Vv0MsSzIaAfJOx1y5bHyWWN9bmMaU56zhuoJFVRs/edit?usp=sharing
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 
 ## Background
@@ -128,7 +128,7 @@ Bosque Fractal does not aim to scale in the traditional sense, but to inspire fr
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

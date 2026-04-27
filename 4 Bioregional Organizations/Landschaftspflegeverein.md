@@ -25,7 +25,7 @@ network-affiliation:
   - "[[Bioregional Weaving Labs]]"
 links:
   - https://youtu.be/k5OiXPqz8pM
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -78,7 +78,7 @@ Grasslands remain carbon-rich and biologically extraordinary; maintaining the mo
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

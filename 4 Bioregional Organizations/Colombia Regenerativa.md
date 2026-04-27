@@ -26,7 +26,7 @@ patterns:
 network-affiliation:
 links:
   - https://youtu.be/R0G68ROe3U8
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Colombia stands as one of the world's most megadiverse countries, encompassing dramatically varied bioregions that range from Andean mountain systems and high-altitude valleys to Caribbean and Pacific coastlines, dense Amazon rainforest, and vast eastern plains. This biological and cultural richness has made Colombia home to extraordinary biodiversity and dozens of Indigenous and Afro-Colombian communities who have stewarded these lands for millennia.
@@ -71,7 +71,7 @@ Across evaluation, mapping, education, and experiments in finance, Colombia Rege
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

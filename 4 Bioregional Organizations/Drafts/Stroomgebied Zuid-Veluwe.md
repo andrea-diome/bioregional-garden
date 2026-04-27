@@ -91,7 +91,7 @@ They're showing that when people care for water, land, and life in the watershed
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"4 🍎 Fruits/Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

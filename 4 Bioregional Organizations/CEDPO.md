@@ -30,7 +30,7 @@ network-affiliation:
 links:
   - https://youtu.be/YPJ2Thbgbdc
   - https://youtu.be/Ip_SmDZgC2o
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Osa Peninsula stretches along Costa Rica's southern Pacific coast, a landscape that National Geographic has recognized as [one of the most biologically intense places on Earth](https://youtu.be/YPJ2Thbgbdc). This remarkable region contains [2.5% of the world's biodiversity and 5% of all plant and animal species](https://youtu.be/YPJ2Thbgbdc) within just three millionths of Earth's surface—a concentration of life that defies comprehension. The peninsula encompasses Corcovado National Park, the largest undeveloped stretch of lowland rainforest globally, Central America's largest Pacific coast mangrove forest, and the Gulf of Dulce, one of only four tropical fjords in the world. This ecological richness exists alongside Ngäbe Indigenous communities and Costa Rican cultures who have stewarded these lands for generations.
@@ -71,7 +71,7 @@ Osa’s challenges do not map neatly onto other regions: deep inequality, youth 
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

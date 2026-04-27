@@ -31,7 +31,7 @@ patterns:
   - Watershed_Repair
 links:
   - https://www.canva.com/design/DAGZcco_p_s/SGmpZwnbMJKz-03C8c8GgQ/edit
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -100,7 +100,7 @@ The group works at landscape scale—today roughly [**150,000 ha**](https://www.
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

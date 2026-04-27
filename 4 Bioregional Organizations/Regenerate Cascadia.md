@@ -33,7 +33,7 @@ links:
   - https://youtu.be/Vgt9g24gi7Q
   - https://youtu.be/6w_kCz9oZ_8
   - https://regeneratecascadia.org/
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Cascadia bioregion stretches roughly [2,500 miles from Southeast Alaska to Cape Mendocino, California](https://youtu.be/Vgt9g24gi7Q), reaching east to the Yellowstone Caldera. The Fraser and Columbia watersheds frame [15 major watersheds and 75 ecoregions](https://youtu.be/Vgt9g24gi7Q). The Cascadia subduction zone has shaped this landscape for millennia—home to more than a thousand generations who have lived bioregionally, with Indigenous peoples stewarding the land since time immemorial.
@@ -90,7 +90,7 @@ Regenerate Cascadia’s story is still unfolding: nested mapping from bioregion 
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

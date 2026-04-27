@@ -22,7 +22,7 @@ patterns:
   - Results_Based_Mecanisms
   - Citizen_or_Community_Science
 links:
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Carolinian Zone (Lake Erie Lowland) stretches Windsor–Toronto—Canada’s southernmost ecoregion, at the northern edge of the eastern deciduous forest. Between the Great Lakes, its mild climate supports exceptional diversity: **~2,200** herbaceous plants, **~400** bird species, and some of the country’s most productive farmland.
@@ -83,7 +83,7 @@ Carolinian Canada’s long-term aim is **community-led, climate-resilient, healt
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

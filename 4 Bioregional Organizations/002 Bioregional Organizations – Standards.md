@@ -48,7 +48,7 @@ status:
 - **`patterns`**: Array of pattern tags that **must match the pattern tags** used in the Activities section of the document (e.g., `#Ecosystem_Management_and_Regeneration` becomes `Ecosystem_Management_and_Regeneration` in the array, without the `#` symbol)
 - **`network-affiliation`**: Array of network affiliations. Include if source file author field includes: `[[BioFi Project]]`, `[[r3-0]]`, `[[Bioregional Weaving Labs]]`, or `[[Commonland]]`. Use wikilink format: `- "[[Network Name]]"`
 - **`links`**: Array of relevant URLs
-- **`status`**: One of: `✅ Human Edited`, `🤖 AI Edited`, `🤖 AI Written`, `🟨 Case Study Incomplete`, or `🏷️ Frontmatter Only`
+- **`status`**: One of: `👨🏼‍🦲 Human Edited`, `🤖 AI Edited`, `🤖 AI Written`, `🟨 Case Study Incomplete`, `🏷️ Frontmatter Only`, or `✅ Case Study Completed`
 
 ### Frontmatter Guidelines
 - Ensure all required fields are present and properly formatted
@@ -229,7 +229,7 @@ Acción Serrana has developed a sophisticated restoration infrastructure which i
 
 **Code** (copy exactly):
 ```dataviewjs
-const folderQuery = '"4 🍎 Fruits/Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {
@@ -310,9 +310,9 @@ A robust monitoring system ensures transparency and scientific rigor...
 
 Before finalizing a Bioregional Organization document, ensure:
 
-- [ ] Frontmatter follows the template in [[Bioregional Organizations – Standards]] with all required fields
+- [ ] Frontmatter follows the template in [[002 Bioregional Organizations – Standards]] with all required fields
 - [ ] `category` is one of: `Bioregional Organizer`, `Learning Network`, `Support Provider`, or `Funder`
-- [ ] `status` is one of: `✅ Human Edited`, `🤖 AI Edited`, `🤖 AI Written`, `🟨 Case Study Incomplete`, or `🏷️ Frontmatter Only`
+- [ ] `status` is one of: `✅ Human Edited`, `🤖 AI Edited`, `🤖 AI Written`, `🟨 Case Study Incomplete`, `🏷️ Frontmatter Only`, or `✅ Case Study Completed`
 - [ ] `activities` array matches subsection headings in Activities section
 - [ ] `patterns` array matches pattern tags used in Activities section (without `#` symbol)
 - [ ] `network-affiliation` includes networks mentioned in source files (if applicable)

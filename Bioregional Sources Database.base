@@ -3,7 +3,7 @@ views:
     name: Table
     filters:
       and:
-        - file.folder == "Bioregional Garden/2 Bioregional Sources"
+        - file.folder == "2 Bioregional Sources"
     order:
       - file.name
       - description

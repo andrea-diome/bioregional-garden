@@ -29,7 +29,7 @@ network-affiliation:
 links:
   - https://www.youtube.com/watch?v=nowoYmBRijw
   - https://docs.google.com/presentation/d/1Ow3Vv0MsSzIaAfJOx1y5bHyWWN9bmMaU56zhuoJFVRs/edit?usp=sharing
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 The Blue Ridge Mountains are among the oldest and most biodiverse landscapes on Earth—[over 1.2 billion years old](https://youtu.be/nowoYmBRijw), older than the Atlantic Ocean. Cherokee people and their ancestors have stewarded these mountains for roughly 12,000 years. In September 2024, Hurricane Helene tore through the region and exposed a structural tension: western North Carolina still hosts more than [5,000 family farms](https://static1.squarespace.com/static/683a3b865372721c08d6b523/t/68fbfecbe9ab627ddbe7016c/1761345227246/BRFF+Profile.pdf), numerous aggregators and distributors, and [40 farmers' markets](https://static1.squarespace.com/static/683a3b865372721c08d6b523/t/68fbfecbe9ab627ddbe7016c/1761345227246/BRFF+Profile.pdf), yet only about **4%** of food purchased locally is produced in the region—underscoring how fragile long supply chains are and why many residents are recommitting to bioregional food sovereignty.
@@ -70,7 +70,7 @@ Localizing western North Carolina’s food system offers measurable returns in f
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

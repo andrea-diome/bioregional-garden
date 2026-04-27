@@ -3,7 +3,7 @@ views:
     name: Table
     filters:
       and:
-        - file.folder == "Bioregional Observatory/4 Bioregional Organizations"
+        - file.folder == "4 Bioregional Organizations"
     order:
       - file.name
       - category

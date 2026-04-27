@@ -1,4 +1,6 @@
 ---
+id: alliance-for-scotlands-rainforest
+type: organization
 category: Bioregional Organizer
 website: https://savingscotlandsrainforest.org.uk/
 description: |
@@ -27,7 +29,7 @@ links:
   - https://savingscotlandsrainforest.org.uk/blog/the-common-ground-forum-what-difference-can-an-award-make
   - https://thecommongroundforum.scot/
   - https://www.act-now.org.uk/Handlers/Download.ashx?IDMF=daab8ba6-02a2-44e8-9f3c-4b3cb406e148
-status: ✅ Human Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -85,7 +87,7 @@ Restoring Scotland's rainforest will take decades, and the vision of a healthy n
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

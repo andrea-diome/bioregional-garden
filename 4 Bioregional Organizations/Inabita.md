@@ -24,7 +24,7 @@ patterns:
 network-affiliation: []
 links:
   - https://www.canva.com/design/DAGc1cZg818/QTw8PNm_Z6GG98iW_aCqBg/edit
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -64,7 +64,7 @@ Planning continues with explicit attention to *how* people contribute together�
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

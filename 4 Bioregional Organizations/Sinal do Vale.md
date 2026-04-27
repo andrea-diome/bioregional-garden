@@ -33,7 +33,7 @@ network-affiliation:
   - "[[BioFi Project]]"
 links:
   - https://youtu.be/YPJ2Thbgbdc
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 
 ## Background
@@ -88,7 +88,7 @@ From the women turning jackfruit into livelihoods at Madre Frutas to the quilomb
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

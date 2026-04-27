@@ -26,7 +26,7 @@ network-affiliation:
   - "[[r3-0]]"
 links:
   - https://youtu.be/XFZpg92MIfQ
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 
 ## Background
@@ -75,7 +75,7 @@ The answers to these questions are still emerging. But in the work of people lik
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

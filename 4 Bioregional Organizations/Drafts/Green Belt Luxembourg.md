@@ -107,7 +107,7 @@ The Green Belt continues to evolve, shaped by the municipalities and communities
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"4 🍎 Fruits/Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

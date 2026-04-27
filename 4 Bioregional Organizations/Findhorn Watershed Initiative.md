@@ -32,7 +32,7 @@ patterns:
 network-affiliation:
 links:
   - https://youtu.be/m47HX3U2Auo
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -85,7 +85,7 @@ FWI is building its three programme areas behind [an explicit, shareable bluepri
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

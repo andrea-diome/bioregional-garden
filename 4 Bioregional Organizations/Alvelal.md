@@ -47,7 +47,7 @@ links:
   - https://youtu.be/QL35HCi30Ac
   - https://commonland.com/landscapes/reversing-desertification-with-regenerative-practices/
   - https://alvelal.es/certificacionecoregenerativa/
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 
@@ -131,7 +131,7 @@ The Altiplano Estepario continues to serve as a lighthouse example of holistic l
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

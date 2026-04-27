@@ -28,7 +28,7 @@ patterns:
 network-affiliation:
 links:
   - https://youtu.be/teEfB0Q-xpE
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 ## Background
 Costa Rica’s global reputation for conservation and carbon neutrality sits uneasily beside Guanacaste’s reality: [380,000 cattle hectares](https://youtu.be/teEfB0Q-xpE) after four hundred years of ranching, heavy pesticide use, and soil loss—[75% of national soil](https://youtu.be/teEfB0Q-xpE) already gone, [95% loss by 2050](https://youtu.be/teEfB0Q-xpE) projected, with brown river plumes visible far offshore after rain. Latin America and the Caribbean, one of Earth’s most biodiverse regions, have [lost 94% abundance](https://youtu.be/teEfB0Q-xpE). As Eduardo Muñoz [puts it](https://youtu.be/teEfB0Q-xpE), the crisis is less about charismatic megafauna than about the sheer volume of life slipping away: "So when people look at me with squared eyes—oh, it's not about the panda bear, it's not about the polar bear—no, it's about the amount of life that we're losing."
@@ -72,7 +72,7 @@ The initiative continues to show that restoring land, communities, and biodivers
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {

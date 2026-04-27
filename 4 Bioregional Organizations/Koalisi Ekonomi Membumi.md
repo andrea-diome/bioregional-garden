@@ -26,7 +26,7 @@ patterns:
   - Commons_Governance_Protocols
 links:
   - https://www.canva.com/design/DAGZcco_p_s/SGmpZwnbMJKz-03C8c8GgQ/edit
-status: 🤖 AI Edited
+status: ✅ Case Study Completed
 ---
 
 ## Background
@@ -73,7 +73,7 @@ The bet is that Tri Hita Karana-style alignment—people, nature, and policy—c
 ## Sources
 
 ```dataviewjs
-const folderQuery = '"Bioregional Observatory/2 Bioregional Sources"';
+const folderQuery = '"Bioregional Garden/2 Bioregional Sources"';
 const orgName = dv.current().file.name;
 
 function norm(s) {
