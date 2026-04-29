@@ -156,6 +156,52 @@ Classification follows:
     - https://www.climate-standards.org/sustainable-landscapes-rating-tool  
     - https://isda-africa.com/isdasoil
 
+### Additional strong candidates
+38. **Interactive Maps | Weald to Waves**  
+    Link: https://www.wealdtowaves.co.uk/category/explore/interactive-maps/
+
+39. **Regenar Development Initiative (RDI)**  
+    Link: https://regenar.org/
+
+40. **Greater Kruger Landscape Financing Strategy**  
+    Link: https://www.undp.org/south-africa/publications/greater-kruger-landscape-financing-strategy
+
+41. **Kwaxala**  
+    Link: https://www.kwaxala.com/
+
+42. **Our Projects | Ogallala Life: Innovative Water Conservation Efforts**  
+    Link: https://www.ogallala.life/projects
+
+43. **Fertile Ground - Metabolic**  
+    Link: https://www.metabolic.nl/publications/fertile-ground/
+
+44. **WEF Finance Solutions for Nature (2025)**  
+    Link: https://reports.weforum.org/docs/WEF_Finance_Solutions_for_Nature_2025.pdf
+
+45. **Finance for Nature Positive: Building a Working Model**  
+    Link: https://www.financeforbiodiversity.org/publications/finance-for-nature-positive-building-a-working-model/
+
+46. **Five rules for scientifically credible nature markets**  
+    Link: https://www.nature.com/articles/s41559-025-02932-z.epdf?sharing_token=ei6qzz2ggnhAGJk82CT8hNRgN0jAjWel9jnR3ZoTv0NPlLQTzVftU5K71mEqLXZSEU3oDVJBNW2msCcfImwhf9yaAD-DosiW3It5QY0wnAjxfCyAmltgNg2Y8ns2JhHq5GS_ner-8K4foAMVMjUQA6geltX2wJHlgHW5MTwHazQ%3D
+
+47. **MDB Common Nature Finance Taxonomy**  
+    Link: https://thedocs.worldbank.org/en/doc/d5b78fb1ff5ab765dd57112b8ea69a59-0320012025/original/MDB-Common-Nature-Finance-Taxonomy.pdf
+
+48. **Sustainable Bonds for Nature: A Practitioners Guide (June 2025)**  
+    Link: https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Sustainable-Bonds-for-Nature-A-Practitioners-Guide-June-2025.pdf
+
+49. **The Planetary Compendium: Case Studies on Planetary Governance**  
+    Link: https://governtheplanet.org/
+
+50. **Democracy-in-the-Digital-Era.pdf**  
+    Link: https://arantzazulab.eus/wp-content/uploads/2025/10/Democracy-in-the-Digital-Era.pdf
+
+51. **Relationalized Finance (essay, v1.0, December 8 2025).pdf**  
+    Link: https://www.bollier.org/files/misc-file-upload/files/Relationalized_Finance_essay_version_1.0_December_8_2025.pdf
+
+52. **The Social Labs Fieldbook (Version 1.0 Draft | January 2015) — Zaid Hassan**  
+    Link: http://www.grovearchive.org/wp-content/uploads/2017/03/Social-Labs-Fieldbook-D12.pdf
+
 ---
 
 ## Weak candidates / leads
